@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Twin Research Host Comparison with Costs</title>
+<style>
+:root{--blue:#0b2e63;--blue2:#0f6fd6;--bg:#f5f7fb;--card:#fff;--line:#d9e1ec;--ink:#1f2937;--muted:#5b6472;--green:#0f766e;--amber:#a16207}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.42}
+.page{max-width:1680px;margin:24px auto;padding:0 18px 36px}
+.hero{background:linear-gradient(135deg,#0b2e63,#0f6fd6);color:white;padding:26px 30px;border-radius:18px;box-shadow:0 12px 28px rgba(15,49,95,.18);margin-bottom:18px}
+.hero h1{margin:0 0 8px;font-size:29px}.hero p{margin:0;color:#e7f0ff;font-size:15px;max-width:1150px}
+.note,.footer{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 18px;margin-bottom:16px;color:var(--muted);font-size:13px}
+.legend{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.card .label{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}.card .value{font-size:18px;font-weight:800;color:var(--blue);margin-top:4px}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 24px rgba(24,39,75,.08)}
+th{background:#102a56;color:white;padding:12px 10px;text-align:left;font-size:12.5px;vertical-align:top;border-right:1px solid rgba(255,255,255,.18)}
+td{padding:12px 10px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);vertical-align:top;font-size:12.5px}
+tr:nth-child(even) td{background:#fbfdff}tr:last-child td{border-bottom:0}td:last-child,th:last-child{border-right:0}
+.rank{font-size:18px;font-weight:800;color:var(--blue);text-align:center}.person{font-weight:800;color:var(--blue);font-size:14px;margin-bottom:6px}.country{color:var(--muted);font-size:12px}
+.badge{display:inline-block;padding:5px 9px;border-radius:999px;font-weight:700;font-size:12px;background:#eef5ff;color:var(--blue);white-space:nowrap}.score{font-size:18px;font-weight:800;color:var(--blue2);white-space:nowrap}
+.cost{font-weight:800;color:#111827}.best{font-weight:700;color:#0f172a}.final{color:var(--blue);font-weight:800}
+.small{font-size:12px;color:var(--muted)}
+@media print{body{background:white}.page{max-width:none;margin:0}.hero,table,.note,.footer,.card{box-shadow:none}.legend{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<div class="page">
+<section class="hero">
+<h1>Digital Twin Research Host Comparison Summary</h1>
+<p>One-table comparison of four potential collaborators for a 6-month research visit focused on city digital twins, IoT, GIS, flood simulation, movement modelling, urban analytics, and scenario prediction. Cost estimates include living cost plus travel/setup assumptions for one person.</p>
+</section>
+
+<div class="note">
+<strong>Cost assumption:</strong> 6-month single-person budget, budget/student-style living, excluding tuition, research bench fees, conference registration, visa fee uncertainty, health insurance uncertainty, and family/dependent costs. LKR values are approximate and should be treated as planning ranges, not final quotations.
+</div>
+
+<div class="legend">
+<div class="card"><div class="label">Lowest cost</div><div class="value">Thailand</div></div>
+<div class="card"><div class="label">Best expertise fit</div><div class="value">Sittichai</div></div>
+<div class="card"><div class="label">Best Europe exposure</div><div class="value">Austria</div></div>
+<div class="card"><div class="label">Highest cost</div><div class="value">Australia</div></div>
+</div>
+
+<table>
+<thead>
+<tr>
+<th style="width:3%">Rank</th>
+<th style="width:11%">Person / Country</th>
+<th style="width:7%">Expertise Match</th>
+<th style="width:14%">Relevant Expertise</th>
+<th style="width:13%">Estimated 6-Month Cost Basis</th>
+<th style="width:8%">Approx. Total in LKR</th>
+<th style="width:12%">Advantages</th>
+<th style="width:11%">Disadvantages</th>
+<th style="width:10%">Opportunity to Explore</th>
+<th style="width:8%">Country / Internal Issues</th>
+<th style="width:5%">Score</th>
+<th style="width:9%">Best Use</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td class="rank">1</td>
+<td><div class="person">Assoc. Prof. Dr. Sittichai Choosumrong</div><div class="country">Thailand — Naresuan University, Phitsanulok</div></td>
+<td><span class="badge">Very high</span></td>
+<td>Urban informatics, FOSS4G, WebGIS, PostGIS, OpenStreetMap, pgRouting, dynamic/emergency routing, IoT-based flood monitoring, GIS decision-support systems.</td>
+<td><span class="cost">THB 120,000–180,000 living + CMB–BKK flight about LKR 178,000 + local transfer/setup about THB 5,000</span></td>
+<td><span class="cost">Approx. LKR 1.45M–2.10M</span></td>
+<td>Best practical fit for building a working GIS–IoT–flood/routing digital twin prototype. Lowest cost option from Sri Lanka.</td>
+<td>Less globally visible than Austria/UK/Australia. Stronger in applied GIS/IoT implementation than advanced city-scale digital twin theory.</td>
+<td>ASEAN exposure: Bangkok, Singapore, Malaysia, Vietnam; FOSS4G/OSGeo networks; regional smart-city/GIS contacts.</td>
+<td>Generally manageable. Watch seasonal rainfall/flooding and avoid advisory regions.</td>
+<td><span class="score">16.5 / 20</span></td>
+<td class="best">Best primary host for implementation.</td>
+</tr>
+
+<tr>
+<td class="rank">2</td>
+<td><div class="person">Prof. Günther Retscher</div><div class="country">Austria — TU Wien, Vienna</div></td>
+<td><span class="badge">Medium–high</span></td>
+<td>GNSS, indoor/outdoor positioning, pedestrian navigation, sensor fusion, cooperative positioning, location-based services, smart mobility.</td>
+<td><span class="cost">EUR 7,800 living for 6 months + EUR 900–1,600 return travel/local setup</span></td>
+<td><span class="cost">Approx. LKR 3.37M–3.64M</span></td>
+<td>Excellent for human movement modelling, positioning, pedestrian movement, indoor/outdoor tracking, and mobility-sensing components.</td>
+<td>Less direct match for flood modelling or IoT flood digital twin development; better as a specialised movement/positioning advisor.</td>
+<td>Very strong European exposure: EU research networks, Schengen travel, geospatial engineering events, nearby conferences.</td>
+<td>Very stable and safe. Main issues: high cost, visa, accommodation, and language/logistics.</td>
+<td><span class="score">16.3 / 20</span></td>
+<td class="best">Best specialist for positioning and movement sensing.</td>
+</tr>
+
+<tr>
+<td class="rank">3</td>
+<td><div class="person">Dr. Nuwan Dias</div><div class="country">United Kingdom — Coventry University</div></td>
+<td><span class="badge">Medium–high</span></td>
+<td>Disaster and emergency management, disaster risk reduction, urban resilience, planning, spatial analysis, simulation-based emergency training, social media in disaster communication.</td>
+<td><span class="cost">GBP 4,800–6,300 living for 6 months + GBP 800–1,100 return travel/local setup</span></td>
+<td><span class="cost">Approx. LKR 2.49M–3.30M</span></td>
+<td>Strong for disaster-risk framing, emergency response, resilience, scenario planning, and governance of digital-twin outputs.</td>
+<td>Less direct technical fit for coding IoT systems, flood simulation engines, WebGIS platforms, or digital twin software.</td>
+<td>Strong UK disaster-management networks, NGOs, conferences, academic links; possible Europe access with separate visa planning.</td>
+<td>Stable country. Main issues: living cost, housing pressure, visa/administrative cost.</td>
+<td><span class="score">15 / 20</span></td>
+<td class="best">Best disaster-resilience and emergency-management advisor.</td>
+</tr>
+
+<tr>
+<td class="rank">4</td>
+<td><div class="person">Dr. Nayomi Kankanamge</div><div class="country">Australia — University of the Sunshine Coast</div></td>
+<td><span class="badge">High</span></td>
+<td>Urban analytics, smart cities, urban big data, digital planning, disaster resilience, citizen science, social media analytics, community engagement.</td>
+<td><span class="cost">AUD 14,855 living for 6 months + AUD 2,500 travel + AUD 1,500 incidentals/setup</span></td>
+<td><span class="cost">Approx. LKR 4.39M–4.98M</span></td>
+<td>Excellent for smart/resilient city framing, urban analytics, public perception, decision-support, and digital technology in planning.</td>
+<td>Less direct evidence of hands-on IoT hardware, routing engines, or flood-monitoring system implementation than Sittichai. Highest cost and long-distance travel.</td>
+<td>Strong Australian planning/smart-city exposure, but side travel is more expensive and geographically isolated.</td>
+<td>Very stable and safe. Main issues: high cost, housing availability, distance.</td>
+<td><span class="score">14.5 / 20</span></td>
+<td class="best">Best secondary collaborator for smart-city and urban analytics framing.</td>
+</tr>
+
+</tbody>
+</table>
+
+<div class="footer">
+<strong>Suggested strategy:</strong> Primary visit with <span class="final">Sittichai, Thailand</span> if the goal is to build a working GIS–IoT–flood/routing digital twin prototype. Add <span class="final">Nayomi</span> for smart-city/urban analytics framing, <span class="final">Günther</span> for positioning and movement modelling, and <span class="final">Nuwan</span> for disaster resilience and emergency-management framing.
+<br><br>
+<span class="small">Exchange-rate assumptions used for LKR approximation: THB≈10.22 LKR, EUR≈387.73 LKR, GBP≈445.49 LKR, AUD≈237.37 LKR. Airfare and living costs fluctuate by booking date, accommodation type, and visa status.</span>
+</div>
+</div>
+</body>
+</html>
